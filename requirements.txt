@@ -1,0 +1,7 @@
+polars>=1.0
+pyarrow
+numpy
+pandas
+statsmodels
+matplotlib
+ipykernel
